@@ -34,7 +34,14 @@
           "imageWidth": 76
         }
       ],
-      "expo-audio"
+      "expo-audio",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow NOVA to use the microphone for voice commands.",
+          "speechRecognitionPermission": "Allow NOVA to recognize your voice commands."
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true,
